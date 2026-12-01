@@ -2096,7 +2096,7 @@ function renderTodayMeal() {
     ${nextLine}
     <div class="meal-actions">
       <button type="button" class="mini-btn" data-mealview="week">${mealWeekLabel()} 식단</button>
-      <button type="button" class="mini-btn" data-mealview="month">11월 전체</button>
+      <button type="button" class="mini-btn" data-mealview="month">${SD.meals.month ? Number(SD.meals.month.split('-')[1]) + '월 전체' : '전체'}</button>
     </div>`;
 }
 
@@ -2956,7 +2956,7 @@ function bindEvents() {
 
 /* 지금 화면의 배포 표식입니다. app.js를 고쳐 올릴 때 이 값을 함께 올려 두면
    켜 둔 태블릿이 새 배포를 알아채고 조용히 알려 줍니다. */
-const BUILD = '2026-11-22-6';
+const BUILD = '2026-12-02-1';
 const WAKE_PREF_KEY = 'urijip-wake-v1';
 const WEATHER_REFRESH_MS = 30 * 60 * 1000;   // 날씨·미세먼지 30분마다
 const VERSION_CHECK_MS = 60 * 60 * 1000;     // 새 배포 확인 1시간마다
